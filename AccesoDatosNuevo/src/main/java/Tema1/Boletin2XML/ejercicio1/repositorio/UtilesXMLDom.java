@@ -1,6 +1,7 @@
 package Tema1.Boletin2XML.ejercicio1.repositorio;
 
 import javax.xml.parsers.DocumentBuilder;
+
 import javax.xml.parsers.DocumentBuilderFactory;
 import javax.xml.parsers.ParserConfigurationException;
 import javax.xml.transform.Transformer;
@@ -20,7 +21,7 @@ import org.xml.sax.SAXException;
 
 import Tema1.Boletin2XML.ejercicio1.modelo.Empleado;
 import Tema1.Boletin2XML.ejercicio1.modelo.Puesto;
-import Tema1.Boletin2XML.exception.EmpleadoException;
+import Tema1.Boletin2XML.ejercicio1.exception.EmpleadoException;
 import Tema1.ejemplosFicheros.EjemploFichero;
 
 import java.io.File;

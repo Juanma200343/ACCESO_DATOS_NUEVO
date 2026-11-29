@@ -1,4 +1,4 @@
-package Tema1.Boletin2XML.servicio;
+package Tema1.Boletin2XML.ejercicio1.servicio;
 
 import java.util.List;
 
