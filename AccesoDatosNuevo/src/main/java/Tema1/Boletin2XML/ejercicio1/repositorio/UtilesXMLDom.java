@@ -2,10 +2,7 @@ package Tema1.Boletin2XML.ejercicio1.repositorio;
 
 import javax.xml.parsers.DocumentBuilder;
 
-<<<<<<< HEAD
-=======
 
->>>>>>> 9da9ed30bfb865ea4e06f33681ec5de9572c3561
 import javax.xml.parsers.DocumentBuilderFactory;
 import javax.xml.parsers.ParserConfigurationException;
 import javax.xml.transform.Transformer;
@@ -25,10 +22,7 @@ import org.xml.sax.SAXException;
 
 import Tema1.Boletin2XML.ejercicio1.modelo.Empleado;
 import Tema1.Boletin2XML.ejercicio1.modelo.Puesto;
-<<<<<<< HEAD
 import Tema1.Boletin2XML.ejercicio1.exception.EmpleadoException;
-=======
->>>>>>> 9da9ed30bfb865ea4e06f33681ec5de9572c3561
 import Tema1.ejemplosFicheros.EjemploFichero;
 import Tema1.Boletin2XML.ejercicio1.exception.*;
 

@@ -2,16 +2,15 @@ package Tema1.Boletin2XML.ejercicio1.repositorio;//
 
 import java.util.ArrayList;
 
+
 import java.util.List;
 import java.util.Set;
 import java.util.TreeSet;
 
 import Tema1.Boletin2XML.ejercicio1.modelo.Empleado;
-<<<<<<< HEAD
+
 import Tema1.Boletin2XML.ejercicio1.exception.EmpleadoException;
-=======
 import Tema1.Boletin2XML.ejercicio1.exception.*;
->>>>>>> 9da9ed30bfb865ea4e06f33681ec5de9572c3561
 
 public class RepoEmpleado {
 	
