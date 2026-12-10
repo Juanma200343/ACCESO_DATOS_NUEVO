@@ -2,6 +2,7 @@ package Tema1.SimulacionXML.Simulacion.src.main.java.repositorio;
 
 import java.io.File;
 
+
 import java.io.IOException;
 
 import java.util.ArrayList;
@@ -80,7 +81,7 @@ public class UtilesXMLDom {
 	
 	public void escribeMascotaEnXML(String nombreFichero, List<Mascota> mascotas) {
 		try {
-			Document documento = this.construyoObjetoDocumento("clinica");
+			Document documento = this.construyoObjetoDocumento("votaciones");
 			// Recupero la raíz del documento
 			Element raiz = documento.getDocumentElement();
 			for (Mascota m : mascotas) {
